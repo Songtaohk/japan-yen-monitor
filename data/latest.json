@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-09T06:01:57+00:00",
-  "generated_at_jst": "2026-12-09T15:01:57+09:00",
+  "generated_at_utc": "2026-12-09T22:39:17+00:00",
+  "generated_at_jst": "2026-12-10T07:39:17+09:00",
   "baseline": {
     "note": "报告 v4 撰写时的基准值，用于计算「自发布以来的变化」",
     "as_of": "2026-08-12",
@@ -32,28 +32,28 @@
     },
     "ust10": {
       "value": 5.01,
-      "as_of": "2026-12-07",
+      "as_of": "2026-12-08",
       "source": "FRED:DGS10",
       "status": "ok",
       "note": "US 10y Treasury CMT, %"
     },
     "ust2": {
-      "value": 4.79,
-      "as_of": "2026-12-07",
+      "value": 4.83,
+      "as_of": "2026-12-08",
       "source": "FRED:DGS2",
       "status": "ok",
       "note": "US 2y Treasury CMT, %"
     },
     "ust30": {
-      "value": 5.37,
-      "as_of": "2026-12-07",
+      "value": 5.38,
+      "as_of": "2026-12-08",
       "source": "FRED:DGS30",
       "status": "ok",
       "note": "US 30y Treasury CMT, %"
     },
     "fedfunds": {
       "value": 3.89,
-      "as_of": "2026-12-07",
+      "as_of": "2026-12-08",
       "source": "FRED:DFF",
       "status": "ok",
       "note": "Fed funds effective, %"
@@ -133,7 +133,7 @@
   "derived": {
     "spread10_pp": 2.29,
     "spread_policy_pp": 2.89,
-    "spread2_pp": 2.953,
+    "spread2_pp": 2.993,
     "hedge_cost_pp": 3.09,
     "hedged_ust10_pct": 1.92,
     "jgb_advantage_bp": 80.0,
