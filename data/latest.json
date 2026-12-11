@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-10T09:54:39+00:00",
-  "generated_at_jst": "2026-12-10T18:54:39+09:00",
+  "generated_at_utc": "2026-12-11T00:30:44+00:00",
+  "generated_at_jst": "2026-12-11T09:30:44+09:00",
   "baseline": {
     "note": "报告 v4 撰写时的基准值，用于计算「自发布以来的变化」",
     "as_of": "2026-08-12",
@@ -31,29 +31,29 @@
       "note": "USD/JPY spot"
     },
     "ust10": {
-      "value": 5.01,
-      "as_of": "2026-12-08",
+      "value": 4.92,
+      "as_of": "2026-12-09",
       "source": "FRED:DGS10",
       "status": "ok",
       "note": "US 10y Treasury CMT, %"
     },
     "ust2": {
-      "value": 4.83,
-      "as_of": "2026-12-08",
+      "value": 4.78,
+      "as_of": "2026-12-09",
       "source": "FRED:DGS2",
       "status": "ok",
       "note": "US 2y Treasury CMT, %"
     },
     "ust30": {
-      "value": 5.38,
-      "as_of": "2026-12-08",
+      "value": 5.31,
+      "as_of": "2026-12-09",
       "source": "FRED:DGS30",
       "status": "ok",
       "note": "US 30y Treasury CMT, %"
     },
     "fedfunds": {
       "value": 3.89,
-      "as_of": "2026-12-08",
+      "as_of": "2026-12-09",
       "source": "FRED:DFF",
       "status": "ok",
       "note": "Fed funds effective, %"
@@ -80,37 +80,36 @@
       "note": "Japan CPI all items, y/y % derived from index"
     },
     "us_cpi_yoy": {
-      "value": 3.72,
-      "as_of": "2026-09-01",
+      "value": 3.73,
+      "as_of": "2026-11-01",
       "source": "FRED:CPIAUCSL (y/y derived)",
-      "status": "stale",
-      "note": "US CPI all items SA, y/y % derived from index",
-      "error": "FRED CPIAUCSL y/y failed: no observation exactly 12 months before 2026-10-01; series has a gap there"
+      "status": "ok",
+      "note": "US CPI all items SA, y/y % derived from index"
     },
     "jgb2": {
-      "value": 1.822,
-      "as_of": "R8.12.9",
+      "value": 1.823,
+      "as_of": "R8.12.10",
       "source": "MOF 国債金利情報 jgbcm.csv",
       "status": "ok",
       "note": "財務省日次公表"
     },
     "jgb10": {
-      "value": 2.694,
-      "as_of": "R8.12.9",
+      "value": 2.681,
+      "as_of": "R8.12.10",
       "source": "MOF 国債金利情報 jgbcm.csv",
       "status": "ok",
       "note": "財務省日次公表"
     },
     "jgb30": {
-      "value": 3.951,
-      "as_of": "R8.12.9",
+      "value": 3.947,
+      "as_of": "R8.12.10",
       "source": "MOF 国債金利情報 jgbcm.csv",
       "status": "ok",
       "note": "財務省日次公表"
     },
     "jgb40": {
       "value": 4.006,
-      "as_of": "R8.12.9",
+      "as_of": "R8.12.10",
       "source": "MOF 国債金利情報 jgbcm.csv",
       "status": "ok",
       "note": "財務省日次公表"
@@ -131,20 +130,19 @@
     }
   },
   "derived": {
-    "spread10_pp": 2.316,
+    "spread10_pp": 2.239,
     "spread_policy_pp": 2.89,
-    "spread2_pp": 3.008,
+    "spread2_pp": 2.957,
     "hedge_cost_pp": 3.09,
-    "hedged_ust10_pct": 1.92,
-    "jgb_advantage_bp": 77.4,
+    "hedged_ust10_pct": 1.83,
+    "jgb_advantage_bp": 85.1,
     "_hedge_note": "対冲成本 = 联邦基金 − 日本隔夜 + 假设基差 0.2pp。基差为假设值，非抓取值 / basis is an assumption, not fetched."
   },
   "errors": [
-    "us_cpi_yoy: FRED CPIAUCSL y/y failed: no observation exactly 12 months before 2026-10-01; series has a gap there",
     "BOJ_POLICY_RATE=1.0% (as of 2026-06-16) vs call-rate monthly average 1.227% (2026-10-01), drift +0.23pp: call rate is ABOVE the recorded policy rate — a HIKE was probably missed. UPDATE BOJ_POLICY_RATE in scripts/refresh.py."
   ],
-  "ok_count": 15,
-  "stale_count": 1,
+  "ok_count": 16,
+  "stale_count": 0,
   "expected_count": 16,
   "never_attempted": []
 }
