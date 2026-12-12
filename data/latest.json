@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-11T11:05:38+00:00",
-  "generated_at_jst": "2026-12-11T20:05:38+09:00",
+  "generated_at_utc": "2026-12-12T00:42:50+00:00",
+  "generated_at_jst": "2026-12-12T09:42:50+09:00",
   "baseline": {
     "note": "报告 v4 撰写时的基准值，用于计算「自发布以来的变化」",
     "as_of": "2026-08-12",
@@ -31,29 +31,29 @@
       "note": "USD/JPY spot"
     },
     "ust10": {
-      "value": 4.92,
-      "as_of": "2026-12-09",
+      "value": 4.93,
+      "as_of": "2026-12-10",
       "source": "FRED:DGS10",
       "status": "ok",
       "note": "US 10y Treasury CMT, %"
     },
     "ust2": {
       "value": 4.78,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "source": "FRED:DGS2",
       "status": "ok",
       "note": "US 2y Treasury CMT, %"
     },
     "ust30": {
-      "value": 5.31,
-      "as_of": "2026-12-09",
+      "value": 5.3,
+      "as_of": "2026-12-10",
       "source": "FRED:DGS30",
       "status": "ok",
       "note": "US 30y Treasury CMT, %"
     },
     "fedfunds": {
-      "value": 3.89,
-      "as_of": "2026-12-09",
+      "value": 4.14,
+      "as_of": "2026-12-10",
       "source": "FRED:DFF",
       "status": "ok",
       "note": "Fed funds effective, %"
@@ -130,12 +130,12 @@
     }
   },
   "derived": {
-    "spread10_pp": 2.239,
-    "spread_policy_pp": 2.89,
+    "spread10_pp": 2.249,
+    "spread_policy_pp": 3.14,
     "spread2_pp": 2.957,
-    "hedge_cost_pp": 3.09,
-    "hedged_ust10_pct": 1.83,
-    "jgb_advantage_bp": 85.1,
+    "hedge_cost_pp": 3.34,
+    "hedged_ust10_pct": 1.59,
+    "jgb_advantage_bp": 109.1,
     "_hedge_note": "対冲成本 = 联邦基金 − 日本隔夜 + 假设基差 0.2pp。基差为假设值，非抓取值 / basis is an assumption, not fetched."
   },
   "errors": [
