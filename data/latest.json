@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-21T17:02:33+00:00",
-  "generated_at_jst": "2026-12-22T02:02:33+09:00",
+  "generated_at_utc": "2026-12-22T02:49:50+00:00",
+  "generated_at_jst": "2026-12-22T11:49:50+09:00",
   "baseline": {
     "note": "报告 v4 撰写时的基准值，用于计算「自发布以来的变化」",
     "as_of": "2026-08-12",
@@ -24,36 +24,36 @@
       "note": "手动维护：政策利率是央行决议的离散值，不是可抓取序列。每次议息后需更新脚本常量。  ⚠️ 与月均值偏离 +0.23pp，请核对政策利率。"
     },
     "usdjpy": {
-      "value": 161.33,
-      "as_of": "2026-12-11",
+      "value": 161.67,
+      "as_of": "2026-12-18",
       "source": "FRED:DEXJPUS",
       "status": "ok",
       "note": "USD/JPY spot"
     },
     "ust10": {
-      "value": 4.99,
-      "as_of": "2026-12-17",
+      "value": 4.98,
+      "as_of": "2026-12-18",
       "source": "FRED:DGS10",
       "status": "ok",
       "note": "US 10y Treasury CMT, %"
     },
     "ust2": {
       "value": 4.81,
-      "as_of": "2026-12-17",
+      "as_of": "2026-12-18",
       "source": "FRED:DGS2",
       "status": "ok",
       "note": "US 2y Treasury CMT, %"
     },
     "ust30": {
-      "value": 5.38,
-      "as_of": "2026-12-17",
+      "value": 5.37,
+      "as_of": "2026-12-18",
       "source": "FRED:DGS30",
       "status": "ok",
       "note": "US 30y Treasury CMT, %"
     },
     "fedfunds": {
       "value": 4.14,
-      "as_of": "2026-12-17",
+      "as_of": "2026-12-18",
       "source": "FRED:DFF",
       "status": "ok",
       "note": "Fed funds effective, %"
@@ -62,25 +62,22 @@
       "value": 67.18,
       "as_of": "2026-11-01",
       "source": "FRED:RBJPBIS",
-      "status": "stale",
-      "note": "Japan BIS real broad EER, 2020=100",
-      "error": "FRED RBJPBIS failed: HTTP Error 403: Forbidden"
+      "status": "ok",
+      "note": "Japan BIS real broad EER, 2020=100"
     },
     "jp_call_rate_monthly_avg": {
       "value": 1.228,
       "as_of": "2026-11-01",
       "source": "FRED:IRSTCI01JPM156N",
-      "status": "stale",
-      "note": "Japan call money, OECD MONTHLY AVERAGE (not the policy rate)",
-      "error": "FRED IRSTCI01JPM156N failed: HTTP Error 403: Forbidden"
+      "status": "ok",
+      "note": "Japan call money, OECD MONTHLY AVERAGE (not the policy rate)"
     },
     "jp_cpi_yoy": {
       "value": -0.4,
       "as_of": "2021-06-01",
       "source": "FRED:JPNCPIALLMINMEI (y/y derived)",
-      "status": "stale",
-      "note": "Japan CPI all items, y/y % derived from index",
-      "error": "FRED JPNCPIALLMINMEI y/y failed: HTTP Error 403: Forbidden"
+      "status": "ok",
+      "note": "Japan CPI all items, y/y % derived from index"
     },
     "us_cpi_yoy": {
       "value": 3.73,
@@ -90,29 +87,29 @@
       "note": "US CPI all items SA, y/y % derived from index"
     },
     "jgb2": {
-      "value": 1.87,
-      "as_of": "R8.12.18",
+      "value": 1.871,
+      "as_of": "R8.12.21",
       "source": "MOF 国債金利情報 jgbcm.csv",
       "status": "ok",
       "note": "財務省日次公表"
     },
     "jgb10": {
-      "value": 2.733,
-      "as_of": "R8.12.18",
+      "value": 2.744,
+      "as_of": "R8.12.21",
       "source": "MOF 国債金利情報 jgbcm.csv",
       "status": "ok",
       "note": "財務省日次公表"
     },
     "jgb30": {
-      "value": 3.953,
-      "as_of": "R8.12.18",
+      "value": 3.977,
+      "as_of": "R8.12.21",
       "source": "MOF 国債金利情報 jgbcm.csv",
       "status": "ok",
       "note": "財務省日次公表"
     },
     "jgb40": {
-      "value": 4.004,
-      "as_of": "R8.12.18",
+      "value": 4.036,
+      "as_of": "R8.12.21",
       "source": "MOF 国債金利情報 jgbcm.csv",
       "status": "ok",
       "note": "財務省日次公表"
@@ -133,22 +130,19 @@
     }
   },
   "derived": {
-    "spread10_pp": 2.257,
+    "spread10_pp": 2.236,
     "spread_policy_pp": 3.14,
-    "spread2_pp": 2.94,
+    "spread2_pp": 2.939,
     "hedge_cost_pp": 3.34,
-    "hedged_ust10_pct": 1.65,
-    "jgb_advantage_bp": 108.3,
+    "hedged_ust10_pct": 1.64,
+    "jgb_advantage_bp": 110.4,
     "_hedge_note": "対冲成本 = 联邦基金 − 日本隔夜 + 假设基差 0.2pp。基差为假设值，非抓取值 / basis is an assumption, not fetched."
   },
   "errors": [
-    "reer: FRED RBJPBIS failed: HTTP Error 403: Forbidden",
-    "jp_call_rate_monthly_avg: FRED IRSTCI01JPM156N failed: HTTP Error 403: Forbidden",
-    "jp_cpi_yoy: FRED JPNCPIALLMINMEI y/y failed: HTTP Error 403: Forbidden",
     "BOJ_POLICY_RATE=1.0% (as of 2026-06-16) vs call-rate monthly average 1.228% (2026-11-01), drift +0.23pp: call rate is ABOVE the recorded policy rate — a HIKE was probably missed. UPDATE BOJ_POLICY_RATE in scripts/refresh.py."
   ],
-  "ok_count": 13,
-  "stale_count": 3,
+  "ok_count": 16,
+  "stale_count": 0,
   "expected_count": 16,
   "never_attempted": []
 }
