@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-23T15:01:21+00:00",
-  "generated_at_jst": "2026-12-24T00:01:21+09:00",
+  "generated_at_utc": "2026-12-24T01:44:42+00:00",
+  "generated_at_jst": "2026-12-24T10:44:42+09:00",
   "baseline": {
     "note": "报告 v4 撰写时的基准值，用于计算「自发布以来的变化」",
     "as_of": "2026-08-12",
@@ -32,28 +32,28 @@
     },
     "ust10": {
       "value": 5.02,
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "source": "FRED:DGS10",
       "status": "ok",
       "note": "US 10y Treasury CMT, %"
     },
     "ust2": {
-      "value": 4.86,
-      "as_of": "2026-12-21",
+      "value": 4.85,
+      "as_of": "2026-12-22",
       "source": "FRED:DGS2",
       "status": "ok",
       "note": "US 2y Treasury CMT, %"
     },
     "ust30": {
       "value": 5.41,
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "source": "FRED:DGS30",
       "status": "ok",
       "note": "US 30y Treasury CMT, %"
     },
     "fedfunds": {
       "value": 4.14,
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "source": "FRED:DFF",
       "status": "ok",
       "note": "Fed funds effective, %"
@@ -87,29 +87,29 @@
       "note": "US CPI all items SA, y/y % derived from index"
     },
     "jgb2": {
-      "value": 1.872,
-      "as_of": "R8.12.22",
+      "value": 1.883,
+      "as_of": "R8.12.23",
       "source": "MOF 国債金利情報 jgbcm.csv",
       "status": "ok",
       "note": "財務省日次公表"
     },
     "jgb10": {
-      "value": 2.754,
-      "as_of": "R8.12.22",
+      "value": 2.774,
+      "as_of": "R8.12.23",
       "source": "MOF 国債金利情報 jgbcm.csv",
       "status": "ok",
       "note": "財務省日次公表"
     },
     "jgb30": {
-      "value": 3.998,
-      "as_of": "R8.12.22",
+      "value": 4.014,
+      "as_of": "R8.12.23",
       "source": "MOF 国債金利情報 jgbcm.csv",
       "status": "ok",
       "note": "財務省日次公表"
     },
     "jgb40": {
-      "value": 4.057,
-      "as_of": "R8.12.22",
+      "value": 4.069,
+      "as_of": "R8.12.23",
       "source": "MOF 国債金利情報 jgbcm.csv",
       "status": "ok",
       "note": "財務省日次公表"
@@ -130,12 +130,12 @@
     }
   },
   "derived": {
-    "spread10_pp": 2.266,
+    "spread10_pp": 2.246,
     "spread_policy_pp": 3.14,
-    "spread2_pp": 2.988,
+    "spread2_pp": 2.967,
     "hedge_cost_pp": 3.34,
     "hedged_ust10_pct": 1.68,
-    "jgb_advantage_bp": 107.4,
+    "jgb_advantage_bp": 109.4,
     "_hedge_note": "対冲成本 = 联邦基金 − 日本隔夜 + 假设基差 0.2pp。基差为假设值，非抓取值 / basis is an assumption, not fetched."
   },
   "errors": [
