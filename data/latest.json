@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-26T01:32:47+00:00",
-  "generated_at_jst": "2026-12-26T10:32:47+09:00",
+  "generated_at_utc": "2026-12-28T18:00:21+00:00",
+  "generated_at_jst": "2026-12-29T03:00:21+09:00",
   "baseline": {
     "note": "报告 v4 撰写时的基准值，用于计算「自发布以来的变化」",
     "as_of": "2026-08-12",
@@ -88,28 +88,28 @@
     },
     "jgb2": {
       "value": 1.892,
-      "as_of": "R8.12.24",
+      "as_of": "R8.12.25",
       "source": "MOF 国債金利情報 jgbcm.csv",
       "status": "ok",
       "note": "財務省日次公表"
     },
     "jgb10": {
-      "value": 2.774,
-      "as_of": "R8.12.24",
+      "value": 2.765,
+      "as_of": "R8.12.25",
       "source": "MOF 国債金利情報 jgbcm.csv",
       "status": "ok",
       "note": "財務省日次公表"
     },
     "jgb30": {
-      "value": 4.023,
-      "as_of": "R8.12.24",
+      "value": 4.032,
+      "as_of": "R8.12.25",
       "source": "MOF 国債金利情報 jgbcm.csv",
       "status": "ok",
       "note": "財務省日次公表"
     },
     "jgb40": {
-      "value": 4.07,
-      "as_of": "R8.12.24",
+      "value": 4.079,
+      "as_of": "R8.12.25",
       "source": "MOF 国債金利情報 jgbcm.csv",
       "status": "ok",
       "note": "財務省日次公表"
@@ -130,12 +130,12 @@
     }
   },
   "derived": {
-    "spread10_pp": 2.246,
+    "spread10_pp": 2.255,
     "spread_policy_pp": 3.14,
     "spread2_pp": 2.958,
     "hedge_cost_pp": 3.34,
     "hedged_ust10_pct": 1.68,
-    "jgb_advantage_bp": 109.4,
+    "jgb_advantage_bp": 108.5,
     "_hedge_note": "対冲成本 = 联邦基金 − 日本隔夜 + 假设基差 0.2pp。基差为假设值，非抓取值 / basis is an assumption, not fetched."
   },
   "errors": [
